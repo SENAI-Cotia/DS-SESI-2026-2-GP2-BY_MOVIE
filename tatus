@@ -1,0 +1,20 @@
+ img/config_icone.png                       | Bin [31m0[m -> [32m506769[m bytes
+ img/coroa.png                              | Bin [31m0[m -> [32m1081[m bytes
+ img/fundo-sobre.png                        | Bin [31m0[m -> [32m375895[m bytes
+ img/infinito.png                           | Bin [31m0[m -> [32m3308[m bytes
+ img/logo.GORASIM.png                       | Bin [31m0[m -> [32m831130[m bytes
+ img/logo.webp                              | Bin [31m0[m -> [32m5482[m bytes
+ img/relogio.png                            | Bin [31m0[m -> [32m74794[m bytes
+ pages/cadastro.html                        |  13 [31m---[m
+ pages/como-funciona.html                   |  74 [32m++++++++++[m[31m--[m
+ pages/home.html                            |  11 [32m++[m
+ pages/login.html                           |  12 [31m--[m
+ pages/pagina-inicial.html                  |  12 [31m--[m
+ pages/quem-somos.html                      |  59 [32m+++++++++[m[31m-[m
+ pages/suporte_e_ajuda.html                 |   5 [32m+[m[31m-[m
+ styles/cadastro.css                        |   9 [31m--[m
+ styles/como-funciona.css                   | 181 [32m+++++++++++++++++++++++++++++[m
+ styles/{suporte_e_ajuda.css => global.css} |   5 [32m+[m[31m-[m
+ styles/pagina-inicial.css                  |   8 [31m--[m
+ styles/quem-somos.css                      |  81 [32m++++++++++++[m[31m-[m
+ 19 files changed, 392 insertions(+), 78 deletions(-)
