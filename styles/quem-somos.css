@@ -1,0 +1,78 @@
+:root{
+  --vermelho:#ff2a1a;
+  --preto:#000;
+  --branco:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#080808;
+  color:var(--branco);
+  font-family:"Inter","Segoe UI",Arial,sans-serif;
+  min-height:100vh;
+  display:flex;flex-direction:column;
+}
+em{font-style:normal;color:var(--vermelho)}
+a{color:inherit;text-decoration:none}
+
+/* CABEÇALHO */
+.bloco{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 36px;gap:20px;background:#000;
+}
+.primeira_parte{display:flex;gap:28px;font-size:12px;color:#bbb}
+.primeira_parte a:hover{color:var(--branco)}
+.segunda_parte{display:flex;align-items:center;gap:16px}
+.barra_pesquisa a{
+  background:#1a1a1a;border:1px solid #333;color:#ddd;
+  border-radius:20px;padding:8px 18px;font-size:11px;
+}
+.config_icone img{display:block;height:auto}
+
+/* CONTEÚDO */
+main{flex:1}
+
+/* HERO */
+.hero-sobre{
+  position:relative;
+  min-height:480px;
+  background:#000 url("../img/fundo-sobre.png") right center / auto 100% no-repeat;
+}
+.hero-sobre::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,#000 0%,#000 42%,rgba(0,0,0,.6) 55%,rgba(0,0,0,0) 72%);
+}
+.hero-conteudo{
+  position:relative;z-index:1;
+  max-width:520px;padding:40px 0 40px 64px;
+}
+.selo{display:flex;align-items:center;margin-bottom:14px}
+.pilula{
+  background:var(--vermelho);color:#fff;font-weight:700;font-size:15px;
+  padding:6px 26px;border-radius:20px;
+}
+.linha{display:block;width:150px;height:2px;background:var(--vermelho)}
+h1{font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.5px;margin-bottom:16px}
+.hero-conteudo p{font-size:13.5px;font-weight:600;line-height:1.5;margin-bottom:22px}
+.traco{display:block;width:42px;height:2px;background:var(--vermelho);margin-top:6px}
+
+/* HISTÓRIA */
+.historia{padding:56px 64px 70px;max-width:900px}
+.historia h2{font-size:38px;font-weight:800;color:var(--vermelho);margin-bottom:12px}
+.historia p{font-size:13.5px;font-weight:600;line-height:1.5}
+
+/* RODAPÉ */
+footer{
+  background:#1e1e1e;text-align:center;
+  padding:20px 16px;font-size:14px;font-weight:600;
+}
+
+/* RESPONSIVO */
+@media (max-width:760px){
+  .bloco{flex-wrap:wrap;justify-content:center}
+  .primeira_parte{order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:16px}
+  .hero-sobre{background-position:center;background-size:cover}
+  .hero-sobre::before{background:rgba(0,0,0,.72)}
+  .hero-conteudo{padding:32px 24px;max-width:100%}
+  h1{font-size:38px}
+  .historia{padding:40px 24px 56px}
+}
