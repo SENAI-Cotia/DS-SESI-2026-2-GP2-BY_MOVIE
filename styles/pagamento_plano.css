@@ -1,0 +1,354 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: black;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 15px 55px;
+    gap: 55px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+.escrita {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.escrita a {
+    color: rgb(207, 207, 207);
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.escrita a:hover {
+    color: red;
+}
+
+.barra_pesquisa input {
+    width: 250px;
+    height: 35px;
+    border-radius: 30px;
+    background-color: rgb(61, 61, 61);
+    border: none;
+    color: white;
+    padding: 10px;
+}
+
+.botao_perfil img {
+    width: 40px;
+    height: 40px;
+}
+
+
+
+
+main {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin: 30px 40px;
+    gap: 20px;
+}
+
+h3 {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+main h3 span {
+    color: #ff2929;
+}
+
+
+/* PLANOS */
+
+.planos {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.plano {
+    background-color: #252525;
+    width: 220px;
+    height: 58px;
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-bottom: 49px;
+    padding: 10px 17px;
+}
+
+.plano img {
+    width: 22px;
+    height: 22px;
+}
+
+.plano .icone {
+    font-size: 15px;
+}
+
+.plano h4 {
+    font-size: 13px;
+    margin: 0;
+}
+
+.plano p {
+    font-size: 8px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+
+
+.seta {
+    color: #ff2929;
+    font-size: 36px;
+    margin-top: 150px;
+}
+
+
+
+
+.filmes {
+    width: 230px;
+    flex-shrink: 0;
+}
+
+.filme {
+    border: 1px solid #555;
+    width: 230px;
+    height: 300px;
+
+    text-align: center;
+    padding: 15px 0 10px;
+}
+
+.filme img {
+    width: 170px;
+    height: 225px;
+    object-fit: cover;
+}
+
+.filme h4 {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+.compra {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.resumo {
+    background-color: #252525;
+    border: 1px solid #555;
+    border-radius: 7px;
+
+    width: 280px;
+    height: 231px;
+
+    padding: 14px 17px;
+    margin-top: 47px;
+}
+
+.resumo p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.total h2 {
+    font-size: 20px;
+}
+
+.total p {
+    font-size: 14px;
+}
+
+button {
+    background-color: #ff2929;
+    color: white;
+    border: none;
+    border-radius: 17px;
+
+    width: 100%;
+    height: 45px;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d91818;
+}
+
+
+
+.sucesso {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 66vh;
+
+    background: #80130f;
+    border-radius: 30px 30px 0 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-top: 35px;
+
+    z-index: 10;
+}
+
+
+
+.check {
+    width: 80px;
+    height: 80px;
+
+    border: 3px solid #aaa;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #aaa;
+    font-size: 55px;
+}
+
+
+.sucesso h1 {
+    color: white;
+    font-size: 22px;
+
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+
+
+.sucesso button {
+    background-color: black;
+    color: white;
+
+    border: 1px solid #ff3038;
+    border-radius: 40px;
+
+    width: 280px;
+    height: 43px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.sucesso button:hover {
+    background-color: #252525;
+}
+
+
+
+.rodape-sucesso {
+    position: absolute;
+    bottom: 45px;
+    left: 4%;
+
+    color: white;
+}
+
+.rodape-sucesso h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.rodape-sucesso p {
+    font-size: 18px;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .escrita {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .barra_pesquisa input {
+        width: 180px;
+    }
+
+    main {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .seta {
+        display: none;
+    }
+
+    .sucesso {
+        height: 60vh;
+    }
+
+    .rodape-sucesso {
+        left: 5%;
+        right: 5%;
+    }
+
+    .rodape-sucesso p {
+        font-size: 14px;
+    }
+
+}
+
