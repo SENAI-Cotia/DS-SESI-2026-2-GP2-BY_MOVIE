@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("../img/fundo\(2\).img");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* PAINEL DE CADASTRO */
+
+.cadastro-container {
+    width: 300px;
+
+    padding: 12px 17px 20px;
+
+    background: #280306;
+
+    border: 1px solid #100000;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+
+    color: white;
+}
+
+/* LOGO */
+
+.logo {
+    text-align: center;
+    color: #c51e26;
+
+    margin-bottom: 5px;
+}
+
+.logo-icon {
+    font-size: 35px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 36px;
+}
+
+.logo h2 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* TÍTULO */
+
+h1 {
+    text-align: center;
+
+    font-size: 26px;
+    font-weight: 500;
+
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+    margin-bottom: 18px;
+}
+
+/* CAMPOS */
+
+.input-group {
+    margin-bottom: 5px;
+}
+
+.input-group label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    margin-bottom: 2px;
+}
+
+.input-group input {
+    width: 100%;
+    height: 42px;
+
+    background: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 0 10px;
+
+    font-size: 14px;
+
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-group input:focus {
+    box-shadow: 0 0 0 2px #ce1d17;
+}
+
+/* BOTÃO AVANÇAR */
+
+button {
+    display: block;
+
+    width: 80%;
+    height: 40px;
+
+    margin: 19px auto 0;
+
+    background: #ce1d17;
+    color: black;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ed3028;
+    transform: scale(1.03);
+}
+
+/* LINK DE LOGIN */
+
+.login-link {
+    text-align: center;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    margin-top: 12px;
+}
+
+.login-link a {
+    color: white;
+    text-decoration: underline;
+
+    margin-left: 3px;
+}
+
+.login-link a:hover {
+    color: #ce1d17;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .cadastro-container {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}

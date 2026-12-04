@@ -1,13 +1,124 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina de cadastro</title>
-    <link rel="stylesheet" href="../styles/cadastro.css">
+
+    <title>BY MOVIE - Cadastro</title>
+
+    <link rel="stylesheet" href="../styles/cadastre.css">
 </head>
+
 <body>
-    <h1>Pagina de cadastro</h1>
-    
+
+    <main class="cadastro-container">
+
+        <div class="logo">
+         <img src="../img/logo.webp" width="200px"> 
+        </div>
+
+        <!-- TÍTULO -->
+        <h1>Cadastrar</h1>
+
+        <form id="cadastroForm">
+
+            <!-- NOME -->
+            <div class="input-group">
+                <label for="nome">Nome do Usuario</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                >
+            </div>
+
+            <!-- EMAIL OU TELEFONE -->
+            <div class="input-group">
+                <label for="contato">Email ou Telefone</label>
+
+                <input
+                    type="text"
+                    id="contato"
+                    name="contato"
+                    required
+                >
+            </div>
+
+            <!-- CPF -->
+            <div class="input-group">
+                <label for="cpf">CPF</label>
+
+                <input
+                    type="text"
+                    id="cpf"
+                    name="cpf"
+                    maxlength="14"
+                    placeholder=""
+                    required
+                >
+            </div>
+
+            <!-- SENHA -->
+            <div class="input-group">
+                <label for="senha">Criar senha</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    required
+                >
+            </div>
+
+            <!-- CONFIRMAR SENHA -->
+            <div class="input-group">
+                <label for="confirmarSenha">Confirmar Senha</label>
+
+                <input
+                    type="password"
+                    id="confirmarSenha"
+                    name="confirmarSenha"
+                    required
+                >
+            </div>
+
+            <!-- BOTÃO -->
+            <button type="submit">
+                AVANÇAR
+            </button>
+
+            <p class="login-link">
+                Já tem uma conta?
+                <a href="index.html">Fazer login</a>
+            </p>
+
+        </form>
+
+    </main>
+
+    <script>
+        const form = document.getElementById("cadastroForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const senha = document.getElementById("senha").value;
+            const confirmarSenha = document.getElementById("confirmarSenha").value;
+
+            if (senha !== confirmarSenha) {
+                alert("As senhas não coincidem!");
+                return;
+            }
+
+            alert("Cadastro preenchido com sucesso!");
+
+        });
+    </script>
+
 </body>
 </html>
