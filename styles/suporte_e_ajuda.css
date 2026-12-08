@@ -1,9 +1,71 @@
-body {
-    background-color: #f2f2f2;
-    font-family: Arial, sans-serif;
+
+/* CONFIGURAÇÃO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* PAGINA */
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 25px;
+}
+
+.cabecalho > img {
+    height: 80px;
+}
+
+.escrita {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.escrita a {
+    color: rgb(207, 207, 207);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.escrita a:hover {
+    color: red;
+}
+
+.barra_pesquisa input {
+    width: 300px;
+    height: 35px;
+    border-radius: 30px;
+    background-color: rgb(61, 61, 61);
+    border: none;
+    color: white;
+    padding: 10px;
+    outline: none;
+}
+
+.barra_pesquisa input::placeholder {
+    color: rgb(200, 200, 200);
+}
+
+.botao_perfil img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+}
+
+
+/* PÁGINA */
 .pagina {
     background-color: black;
     color: white;
@@ -14,60 +76,6 @@ body {
     padding-bottom: 15px;
 }
 
-/* CABEÇALHO */
-header {
-    background-color: #090909;
-    height: 45px;
-    padding: 5px;
-}
-
-.logo {
-    display: inline-block;
-    margin-left: 20px;
-    width: 12%;
-}
-
-.logo h2 {
-    color: red;
-    font-size: 20px;
-    margin: 0;
-}
-
-.logo small {
-    color: red;
-    font-size: 8px;
-}
-
-nav {
-    display: inline-block;
-    margin-left: 12%;
-}
-
-nav a {
-    color: #cccccc;
-    text-decoration: none;
-    font-size: 11px;
-    margin: 10px;
-}
-
-.buscar {
-    background-color: #181818;
-    border: 1px solid #333333;
-    border-radius: 20px;
-    width: 120px;
-    padding: 8px;
-    color: white;
-    margin-left: 8%;
-    font-size: 9px;
-}
-
-button {
-    background-color: #ed2631;
-    color: white;
-    border: none;
-    border-radius: 20px;
-    padding: 8px 15px;
-}
 
 /* PARTE PRINCIPAL */
 .principal {
@@ -115,7 +123,13 @@ button {
     color: white;
     border: none;
     width: 85%;
+    outline: none;
 }
+
+.pesquisa input::placeholder {
+    color: rgb(200, 200, 200);
+}
+
 
 /* ASSUNTOS MAIS PROCURADOS */
 .assuntos {
@@ -133,7 +147,7 @@ button {
     border: 1px solid #501010;
     border-radius: 15px;
     width: 19%;
-    height: 55px;
+    height: 65px;
     margin: 5px;
     padding: 5px;
     display: inline-block;
@@ -153,7 +167,8 @@ button {
     width: 65%;
 }
 
-/* TODOS OS TOPICOS */
+
+/* TODOS OS TÓPICOS */
 .topicos {
     padding: 20px;
 }
@@ -168,7 +183,7 @@ button {
     border: 1px solid #501010;
     border-radius: 15px;
     width: 42%;
-    height: 65px;
+    height: 75px;
     margin: 10px;
     padding: 5px;
     display: inline-block;
@@ -197,16 +212,13 @@ button {
     margin: 0;
 }
 
+
 /* CONTATO */
 .contato {
     background-color: #300808;
     border-radius: 15px;
-    margin-top: 25px;
-    margin-right: 20px;
-    margin-bottom: 25px;
-    margin-left: 20px;
+    margin: 25px 20px;
     padding: 15px;
-    margin: 2px solid rgb(186, 30, 30);
     border: 2px solid #921c1c;
 }
 
@@ -225,7 +237,7 @@ button {
 
 .texto-contato h2 {
     font-size: 23px;
-    margin-bottom: 30px;
+    margin-bottom: 15px;
 }
 
 .texto-contato p {
@@ -235,12 +247,94 @@ button {
 .contato button {
     margin-left: 15%;
     padding: 12px 20px;
+    background-color: #921c1c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
 }
 
-/* RODAPE */
+.contato button:hover {
+    background-color: #bd2525;
+}
+
+
+/* RODAPÉ */
 footer {
     text-align: center;
     padding: 15px;
     color: #999999;
     font-size: 13px;
+}
+
+
+/* AJUSTE PARA CELULAR */
+@media (max-width: 900px) {
+
+    .cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .escrita {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .barra_pesquisa input {
+        width: 220px;
+    }
+
+    .pagina {
+        width: 95%;
+    }
+
+    .card {
+        width: 45%;
+    }
+
+    .topico {
+        width: 90%;
+    }
+
+    .pesquisa {
+        width: 90%;
+    }
+
+    .contato button {
+        margin-left: 10px;
+        margin-top: 15px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .escrita a {
+        font-size: 14px;
+    }
+
+    .principal h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .topico {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .topico p {
+        font-size: 10px;
+    }
+
+    .texto-contato h2 {
+        font-size: 18px;
+    }
+
 }
