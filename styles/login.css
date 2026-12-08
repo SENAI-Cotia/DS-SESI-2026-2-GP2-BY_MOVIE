@@ -16,14 +16,14 @@ body {
      linear-gradient(
             rgba(0, 0, 0, 0.65),
             rgba(0, 0, 0, 0.65)),
-        url("../img/fundo\(2\).img");
+        url("../img/fundo.png");
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-/* PAINEL DE LOGIN */
+
 
 .login-container {
     width: 360px;
@@ -173,7 +173,6 @@ button:hover {
     text-decoration: underline;
 }
 
-@media (max-width: 480px) {
 
     body {
         padding: 15px;
@@ -184,4 +183,4 @@ button:hover {
         max-width: 360px;
     }
 
-}
+

@@ -16,16 +16,16 @@
     <main class="cadastro-container">
 
         <div class="logo">
-         <img src="../img/logo.webp" width="200px"> 
+         <img src="../img/logo.png" width="150px"> 
         </div>
 
-        <!-- TÍTULO -->
+
         <h1>Cadastrar</h1>
 
         <form id="cadastroForm">
 
-            <!-- NOME -->
-            <div class="input-group">
+
+            <div class="bloco">
                 <label for="nome">Nome do Usuario</label>
 
                 <input
@@ -36,8 +36,7 @@
                 >
             </div>
 
-            <!-- EMAIL OU TELEFONE -->
-            <div class="input-group">
+            <div class="bloco">
                 <label for="contato">Email ou Telefone</label>
 
                 <input
@@ -48,8 +47,7 @@
                 >
             </div>
 
-            <!-- CPF -->
-            <div class="input-group">
+            <div class="bloco">
                 <label for="cpf">CPF</label>
 
                 <input
@@ -62,8 +60,8 @@
                 >
             </div>
 
-            <!-- SENHA -->
-            <div class="input-group">
+        
+            <div class="bloco">
                 <label for="senha">Criar senha</label>
 
                 <input
@@ -74,8 +72,8 @@
                 >
             </div>
 
-            <!-- CONFIRMAR SENHA -->
-            <div class="input-group">
+    
+            <div class="bloco">
                 <label for="confirmarSenha">Confirmar Senha</label>
 
                 <input
@@ -86,7 +84,6 @@
                 >
             </div>
 
-            <!-- BOTÃO -->
             <button type="submit">
                 AVANÇAR
             </button>
@@ -111,7 +108,7 @@
             const confirmarSenha = document.getElementById("confirmarSenha").value;
 
             if (senha !== confirmarSenha) {
-                alert("As senhas não coincidem!");
+                alert("As senhas são diferentes!");
                 return;
             }
 
