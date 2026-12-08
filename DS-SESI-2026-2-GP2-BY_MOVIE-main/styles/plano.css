@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -6,11 +7,8 @@
 }
 
 body {
-    background-color: #000000;
+    background-color: #000;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     padding: 20px;
 }
 
@@ -18,68 +16,57 @@ body {
     background-color: #000;
     color: white;
     width: 100%;
-    max-width: 1090px;
+    max-width: 2000px;
     min-height: 800px;
     padding: 25px 30px;
 }
 
-/* MENU */
 
-.menu {
+.cabecalho {
+    background-color: #000;
+    width: 100%;
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+    gap: 20px;
 }
 
-.logo {
-    color: #ed1c24;
-    text-align: center;
-    font-size: 13px;
+.cabecalho > img {
+    height: 65px;
 }
 
-.logo span {
-    font-size: 27px;
-}
-
-.logo h3 {
-    font-size: 12px;
-}
-
-nav {
+.escrita {
     display: flex;
-    gap: 35px;
+    align-items: center;
+    gap: 55px;
 }
 
-nav a,
-.login a {
-    color: white;
+.escrita a {
+    color: #fff;
+    font-size: 17px;
     text-decoration: none;
-    font-size: 13px;
 }
 
-nav a:hover,
-nav .ativo {
-    border-bottom: 2px solid red;
-    padding-bottom: 7px;
+.escrita a:hover {
+    color: #e50914;
 }
 
-.login {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.login button {
-    background: #e50914;
-    color: white;
+.barra_pesquisa input {
+    width: 350px;
+    height: 38px;
+    border-radius: 30px;
+    background-color: #3d3d3d;
     border: none;
-    border-radius: 20px;
-    padding: 9px 15px;
-    cursor: pointer;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
 }
 
-/* TÍTULO */
+.botao_perfil img {
+    height: 60px;
+}
+
+
 
 .titulo {
     text-align: center;
@@ -87,7 +74,7 @@ nav .ativo {
 }
 
 .titulo p {
-    font-size: 15px;
+    font-size: 16px;
 }
 
 .titulo h1 {
@@ -101,24 +88,25 @@ nav .ativo {
 }
 
 .subtitulo {
-    color: #ccc;
+    color: white;
 }
 
-/* CARDS */
+/* PLANOS */
 
 .planos {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 25px;
 }
 
 .card {
     width: 33.33%;
-    min-height: 370px;
+    min-height: 590px;
     border: 1px solid;
     border-radius: 7px;
     text-align: center;
-    padding: 15px 12px;
+    padding: 20px 15px;
     position: relative;
 }
 
@@ -129,7 +117,7 @@ nav .ativo {
 }
 
 .card h4 {
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .icone {
@@ -137,12 +125,24 @@ nav .ativo {
     height: 35px;
 }
 
+/* IMAGENS */
+
 .imagem {
-    font-size: 75px;
     margin: 12px 0;
+    height: 285px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-/* CORES DOS PLANOS */
+.imagem img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* CORES DOS CARDS */
 
 .silver {
     border-color: #777;
@@ -163,34 +163,38 @@ nav .ativo {
     color: #ffca28;
 }
 
-.small {
-    border-color: #8b1010;
+.card.small {
+    border-color: #e50914;
 }
 
-.small h2,
-.small .icone,
-.small h4 {
+.card.small h2,
+.card.small .icone,
+.card.small h4 {
     color: #e50914;
 }
 
-/* BENEFÍCIOS */
+/* LISTAS */
 
 .card ul {
     list-style: none;
     text-align: left;
-    font-size: 11px;
+    font-size: 13px;
     margin: 10px 5px;
 }
 
 .card ul li {
-    margin: 9px 0;
+    margin: 11px 0;
 }
 
 /* PREÇOS */
 
 .preco {
     font-size: 25px;
-    margin: 12px 0;
+    margin: 15px 0;
+}
+
+.silver .preco {
+    color: #ccc;
 }
 
 .gold .preco {
@@ -201,10 +205,6 @@ nav .ativo {
     color: #e50914;
 }
 
-.silver .preco {
-    color: #ccc;
-}
-
 /* BOTÕES */
 
 .card button {
@@ -212,8 +212,8 @@ nav .ativo {
     color: white;
     border: 1px solid white;
     border-radius: 20px;
-    padding: 8px 17px;
-    font-size: 11px;
+    padding: 9px 17px;
+    font-size: 12px;
     cursor: pointer;
 }
 
@@ -232,20 +232,21 @@ nav .ativo {
 
 /* RESPONSIVIDADE */
 
-@media (max-width: 750px) {
+@media (max-width: 900px) {
 
-    .menu {
+    .cabecalho {
         flex-direction: column;
     }
 
-    nav {
+    .escrita {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 20px;
     }
 
-    .titulo h1 {
-        font-size: 27px;
+    .barra_pesquisa input {
+        width: 280px;
+        margin: 10px 0;
     }
 
     .planos {
@@ -255,7 +256,14 @@ nav .ativo {
 
     .card {
         width: 100%;
-        max-width: 350px;
+        max-width: 400px;
     }
 
+    .titulo h1 {
+        font-size: 27px;
+    }
+    .footer{
+  background:#1e1e1e;text-align:center;
+  padding:20px 16px;font-size:14px;font-weight:600;
+}
 }
