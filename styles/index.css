@@ -1,0 +1,201 @@
+.cabecalho{
+
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    display: flex;
+
+    img{
+        height: 70px;
+        display: flex;
+    }
+    .escrita{
+    a{
+        color: rgb(207, 207, 207);
+        font-family: Arial, Helvetica, sans-serif;
+        margin-right: 130px;
+        font-size: 18px;
+        text-decoration: none;
+    }
+    padding-top: 35px;
+
+    a:hover{
+        color: red;
+    }
+}
+    .barra_pesquisa{
+
+        input{
+            width: 400px;
+            height: 35px;
+            border-radius: 30px;
+            background-color: rgb(61, 61, 61);
+            border: none;
+            color: white;
+            margin-top: 27px;
+            margin-left: 80px;
+        }   
+    }
+
+    .inicio{
+        margin-left: 80px;
+    }
+}
+
+
+.botao_perfil{
+    a{
+        height: 50px;
+      margin-left: 70px;
+
+    }
+    
+}
+
+body{
+    background-color: black;
+
+.container{
+    max-width: 1700px;
+    margin: 0 auto;
+}
+
+}
+h2{
+    color: white;
+    margin-right: 15px;
+    font-size: 20px;
+    
+    
+}
+.começo{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1700px;
+    
+    
+    img{
+        margin-right: 10px;
+    }
+  .icone{
+    margin-top: 20px;
+    margin-left: 500px; 
+  }
+  a{
+    margin-top: 20px;
+  }
+}
+h1{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.vermelho{
+    color: brown;
+}
+
+.contentBanner {
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.imagem-central{
+    margin-left: 1500px; 
+}
+p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+hr{
+    background-color: rgb(143, 40, 40);
+    width: 70px;
+    margin-left: 1px;
+}
+.alinhamento{
+    display: flex;
+}
+.alinhamento2{
+    margin-right: 170px;
+}
+.circulo{
+    background-color: brown;
+    border-radius: 1000px; 
+    width: 25px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.blocos{
+    color: rgb(0, 0, 0);
+   border: 1px solid brown;
+   border-radius: 50px;
+   width: 300px;
+   padding-left: 15px;
+   font-family: Arial, Helvetica, sans-serif;
+   margin-right: 100px;
+   margin-top: 25px;
+}
+.harry-potter{
+    img{
+        border-radius: 20px;
+        padding-right: 170px;
+        
+    }
+    h1{
+        margin-right: 250px;
+    }
+    display: flex;
+   
+}
+.ver-todos{
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    width: 105px;
+    text-align: center;
+    border: solid 2px brown;
+}
+.alinhamento3{
+    display: flex;
+    margin-top: 70px;
+}
+.alinhamento4{
+    margin-right: 250px;
+}
+
+.divisao{
+    border: solid 10px red;
+    border-radius: 20px;
+    width: auto;
+}
+
+.borda-densa{
+    border: solid 10px red;
+}
+
+.segunda-vez{
+    width: 170px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.primeira-img{
+    margin-left: 1500px;
+    width: 500px;
+    display: block;
+}
+.início{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.pessoa{
+    color: white;
+}
+.primeira{
+    display: flex;
+}
+
