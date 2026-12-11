@@ -1,55 +1,222 @@
-
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BY MOVIE — Filmes disponíveis</title>
-  <link rel="stylesheet" href="../styles/ficçao.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="../styles/ficçao00.css">
 </head>
 <body>
-  <main class="pagina">
-
- <div class="config_icone">
-    <img src="../imagen_logo/logo.GORASIM.png" width="90px">
+    
+    <div class="container">
+    <div class="cabecalho">
+        <img src="../imagen_logo/logo.GORASIM.png">
+        <div class="escrita">
+            <a class="inicio" href="">Início</a>
+            <a href="">Filmes</a>
+            <a href="">Como Funciona</a>
+            <a href="">Planos</a>
+            <a href="">Sobre nós</a>
+        </div>
+        <div class="barra_pesquisa">
+            <input type="text" placeholder="   Buscar...">
+        </div>
+        <div class="botao_perfil">
+            <a href=""><img src="../imagen_logo/Ícone de Perfil Vermelho em Fundo Preto.png"></a>
+        </div>
     </div>
 
-    <header class="topo">
-      <a class="marca" href="#" aria-label="BY MOVIE">
-      </a>
-      <nav class="navegacao">
-        <a href="home.html">Início</a>
-        <a href="como-funciona.html">Como funciona</a>
-        <a class="ativo" href="paginas_filmes.html">Filmes disponíveis</a>
-        <a href="">Planos</a>
-        <a href="quem-somos.html">Sobre nos</a>
-      </nav>
-      <div class="acoes">
-        <a class="entrar" href="#"><span class="usuario"></span>Entrar</a>
-        <a class="botao" href="#">Começar agora <span>→</span></a>
-      </div>
-    </header>
-
     <nav class="categorias" aria-label="Categorias de filmes">
-        <a href="filmeDeacao.html">Ação</a>
-      <a  class="selecionada" href="filmeDeFicçãocientifica.html">Ficção científica</a>
+  <a href="filmeDeacao.html">Ação</a>
+      <a class="selecionada" href="filmeDeFicçãocientifica.html">Ficção científica</a>
       <a href="filmeDeFantasia.html">Fantasia</a>
-       <a  href="paginas_filme_terror.html">Terror/Suspense</a>
+      <a href="paginas_filme_terror.html">Terror/Suspense</a>
     </nav>
 
-    <section class="catalogo" aria-label="Filmes disponíveis">
-        <article class="filme"><img src="../imagen_ficção/blade_runner.jpg" alt="Pôster de blade runner"><p>Blade Runner 2044</p></article>
-      <article class="filme"><img src="../imagen_ficção/Interstellar_Filme.png" alt="Pôster de interstellar"><p>Interstellar</p></article>
-      <article class="filme"><img src="../imagen_ficção/Jurassic_Park_3_poster.jpg" alt="Pôster de Jurassic Park 3"><p>Jurassic Park 3</p></article>
-      <article class="filme"><img src="../imagen_ficção/Jogador_Numero_1.jpg" alt="Pôster de Jogador Numero 1"><p>Jogador Numero 1</p></article>
-      <article class="filme"><img src="../imagen_ficção/Devorador_de_estrelas.jpg" alt="Pôster de Devorador de Estrelas "><p>Devorador De Estrelas</p></article>
-      <article class="filme"><img src="../imagen_ficção/prew.jpg" alt="Pôster de Prew"><p>Prew</p></article>
-      <article class="filme"><img src="../imagen_ficção/Evangelion.jpg" alt="Pôster de Evangelion"><p>Evangelion</p></article> 
-      <article class="filme"><img src="../imagen_ficção/A_chegada.jpg" alt="Pôster De A chegada"><p>A chegada</p></article> 
-      <article class="filme"><img src="../imagen_ficção/Matrix.jpg" alt="pÔster De Matrix"><p>Matrix</p></article> 
-      <article class="filme"><img src="../imagen_ficção/Alien_Romulus.jpg" alt="Pôster de Alien Romulos"><p>Alien Romulos</p></article> 
-      <article class="filme"><img src="../imagen_ficção/Cowboy_Bebop.png" alt="Pôster de os Cowboy Bebop"><p>Cowboy bebop </p></article> 
-      <article class="filme"><img src="../imagen_ficção/De_ Volta_Pro_Futuro.jpg" alt="Pôster de De Volta Pro Futuro"><p>De Volta Pro Futuro</p></article> 
-    </section>
-  </main>
+    
+    <main class="catalogo">
+
+        <div class="titulo">
+            <h1>Filmes De Ficção Científica</h1>
+            <p>Explore nosso catálogo e escolha seu próximo filme.</p>
+        </div>
+
+        <div class="filmes">
+
+        
+            <div class="filme">
+                <img src="../imagen_ficção/A_chegada.jpg" alt="A Chegada">
+
+                <div class="informacoes">
+                    <h2>A Chegada</h2>
+                    <p class="genero">Ficção científica • Drama</p>
+                    <p>
+                        Uma mulher chega a Terra com uma missão misteriosa e precisa se comunicar com alienígenas para evitar uma guerra.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            
+            <div class="filme">
+                <img src="../imagen_acao/Star_Wars.jpg" alt="Star Wars">
+
+                <div class="informacoes">
+                    <h2>Star Wars</h2>
+                    <p class="genero">Ficção científica • Aventura</p>
+                    <p>
+                        Uma aventura espacial envolvendo heróis,
+                        batalhas intergalácticas e o destino da galáxia.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+    
+            <div class="filme">
+                <img src="../imagen_ficção/Alien_Romulus.jpg" alt="Alien: Romulus">
+
+                <div class="informacoes">
+                    <h2>Alien: Romulus</h2>
+                    <p class="genero">Ficção científica  Terror  Aventura</p>
+                    <p>
+                        Uma equipe de exploradores espaciais enfrenta uma ameaça alienígena mortal em uma nave desconhecida.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+<div class="filme">
+                <img src="../imagen_ficção/Avatar.jpg" alt="Avatar">
+
+                <div class="informacoes">
+                    <h2>Avatar</h2>
+                    <p class="genero">Ficção científica • Aventura</p>
+                    <p>
+                        Um ex-fuzileiro naval paraplégico é enviado a Pandora, um mundo alienígena, onde ele se envolve em um conflito entre os humanos e os nativos Na'vi.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            <div class="filme">
+                <img src="../imagen_ficção/blade_runner.jpg" alt="Blade Runner">
+
+                <div class="informacoes">
+                    <h2>Blade Runner</h2>
+                    <p class="genero">Ficção científica  Ficção</p>
+                    <p>
+                        Um caçador de androides é contratado para eliminar replicantes fugitivos em um futuro distópico.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            <div class="filme">
+                <img src="../imagen_ficção/Cowboy_Bebop.png" alt="Cowboy Bebop">
+
+                <div class="informacoes">
+                    <h2>Cowboy Bebop</h2>
+                    <p class="genero">Ficção científica  Aventura</p>
+                    <p>
+                    Um grupo de especialistas em caçar recompensas viaja pelo espaço em busca de criminosos perigosos.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+                     <div class="filme">
+                <img src="../imagen_ficção/De_ Volta_Pro_Futuro.jpg" alt="De Volta para o Futuro">
+
+                <div class="informacoes">
+                    <h2>De Volta para o Futuro</h2>
+                    <p class="genero">Ficção científica  Aventura</p>
+                    <p>
+                        Um jovem é transportado para o futuro e precisa encontrar uma maneira de voltar para o presente.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+               <div class="filme">
+                <img src="../imagen_ficção/Devorador_de_estrelas.jpg" alt="Devorador de Estrelas">
+
+                <div class="informacoes">
+                    <h2>Devorador de Estrelas</h2>
+                    <p class="genero">Ficção científica  Aventura</p>
+                    <p>
+                        Um grupo de astronalta viaja pelo espaço em busca de um planeta habitável.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            <div class="filme">
+                <img src="../imagen_ficção/Jurassic_Park_3_poster.jpg" alt="Jurassic Park 3">
+
+                <div class="informacoes">
+                    <h2>Jurassic Park 3</h2>
+                    <p class="genero">Ação  Ficçao Aventura</p>
+                    <p>
+                        Um grupo de cientista retorna a ilha de Isla Sorna para estudar os dinossauros
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+ <div class="filme">
+                <img src="../imagen_ficção/Evangelion.jpg" alt="Evangelion">
+
+                <div class="informacoes">
+                    <h2>Evangelion</h2>
+                    <p class="genero">Ficção científica  Aventura</p>
+                    <p>
+                    Um grupo de jovens pilotam mechas gigantes em uma luta contra criaturas misteriosas.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            <div class="filme">
+                <img src="../imagen_ficção/Interstellar_Filme.png" alt="Interstellar">
+
+                <div class="informacoes">
+                    <h2>Interstellar</h2>
+                    <p class="genero">Ficção científica  Aventura</p>
+                    <p>
+                        Um grupo de astronalta viaja pelo espaço em busca de um planeta habitável.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+            <div class="filme">
+                <img src="../imagen_ficção/Jogador_Numero_1.jpg" alt="Jogador Número 1">
+
+                <div class="informacoes">
+                    <h2>Jogador Número 1</h2>
+                    <p class="genero">Ação  Ficçao</p>
+                    <p>
+                    Um jovem entra em um mundo virtual de jogos de tabuleiro e descobre que a realidade é mais complexa do que parece.
+                    </p>
+                    <a href="">Ver filme</a>
+                </div>
+            </div>
+
+<footer>
+    © 2026 By Movie. Todos os direitos reservados. Sua imaginação não tem limite!
+  </footer>
+
+        </div>
+
+      </div>
+
+    </main>
+
+    <div class="rodape">
+        <footer>
+    © 2026 By Movie. Todos os direitos reservados. Sua imaginação não tem limite!
+  </footer>
+  </div>
+
 </body>
 </html>
