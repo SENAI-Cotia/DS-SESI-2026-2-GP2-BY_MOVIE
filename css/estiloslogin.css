@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image:
+        url("../img/fundo\(2\).img");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* PAINEL DE LOGIN */
+
+.login-container {
+    width: 360px;
+    padding: 25px 22px 38px;
+
+    background: #280306;
+
+    border: 1px solid #100000;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+
+    color: white;
+}
+
+.logo {
+    text-align: center;
+    color: #c51e26;
+    margin-bottom: 8px;
+    
+}
+
+.logo-icon {
+    font-size: 43px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 45px;
+}
+
+.logo h2 {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+    margin-bottom: 48px;
+}
+
+
+.input-group {
+    margin-bottom: 8px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.input-group input {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: white;
+    padding: 0 14px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 45px;
+}
+
+.eye {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    color: black;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+
+.forgot {
+    display: block;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-top: 7px;
+}
+
+button {
+    display: block;
+
+    width: 80%;
+    height: 48px;
+
+    margin: 32px auto 5px;
+
+    background: #ce1d17;
+    color: black;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ed3028;
+    transform: scale(1.03);
+}
+
+.register {
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-top: 5px;
+}
+
+.register a {
+    color: white;
+    text-decoration: none;
+}
+
+.register a:hover,
+.forgot:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 360px;
+    }
+
+}

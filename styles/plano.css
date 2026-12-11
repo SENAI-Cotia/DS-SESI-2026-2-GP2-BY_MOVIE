@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: #000;
+    color: white;
+    width: 100%;
+    max-width: 2000px;
+    min-height: 800px;
+    padding: 25px 30px;
+}
+
+
+.cabecalho {
+    background-color: #000;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cabecalho > img {
+    height: 65px;
+}
+
+.escrita {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.escrita a {
+    color: #fff;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.escrita a:hover {
+    color: #e50914;
+}
+
+.barra_pesquisa input {
+    width: 350px;
+    height: 38px;
+    border-radius: 30px;
+    background-color: #3d3d3d;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.botao_perfil img {
+    height: 60px;
+}
+
+
+
+.titulo {
+    text-align: center;
+    margin: 35px 0 25px;
+}
+
+.titulo p {
+    font-size: 16px;
+}
+
+.titulo h1 {
+    font-size: 39px;
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.titulo h1 span {
+    color: #e50914;
+}
+
+.subtitulo {
+    color: white;
+}
+
+/* PLANOS */
+
+.planos {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.card {
+    width: 33.33%;
+    min-height: 590px;
+    border: 1px solid;
+    border-radius: 7px;
+    text-align: center;
+    padding: 20px 15px;
+    position: relative;
+}
+
+.card h2 {
+    font-size: 34px;
+    margin-top: 5px;
+    font-weight: 900;
+}
+
+.card h4 {
+    font-size: 14px;
+}
+
+.icone {
+    font-size: 35px;
+    height: 35px;
+}
+
+/* IMAGENS */
+
+.imagem {
+    margin: 12px 0;
+    height: 285px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* CORES DOS CARDS */
+
+.silver {
+    border-color: #777;
+}
+
+.silver h2,
+.silver .icone {
+    color: #bdbdbd;
+}
+
+.gold {
+    border-color: #a77a00;
+}
+
+.gold h2,
+.gold .icone,
+.gold h4 {
+    color: #ffca28;
+}
+
+.card.small {
+    border-color: #e50914;
+}
+
+.card.small h2,
+.card.small .icone,
+.card.small h4 {
+    color: #e50914;
+}
+
+/* LISTAS */
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    font-size: 13px;
+    margin: 10px 5px;
+}
+
+.card ul li {
+    margin: 11px 0;
+}
+
+/* PREÇOS */
+
+.preco {
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.silver .preco {
+    color: #ccc;
+}
+
+.gold .preco {
+    color: #ffca28;
+}
+
+.small .preco {
+    color: #e50914;
+}
+
+/* BOTÕES */
+
+.card button {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 9px 17px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.gold button {
+    border-color: #ffca28;
+}
+
+.small button {
+    border-color: #e50914;
+}
+
+.card button:hover {
+    background-color: white;
+    color: black;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        flex-direction: column;
+    }
+
+    .escrita {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .barra_pesquisa input {
+        width: 280px;
+        margin: 10px 0;
+    }
+
+    .planos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .titulo h1 {
+        font-size: 27px;
+    }
+    .footer{
+  background:#1e1e1e;text-align:center;
+  padding:20px 16px;font-size:14px;font-weight:600;
+}
+}
